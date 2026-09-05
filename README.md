@@ -2,7 +2,7 @@
   
 # Gurkirat Singh
 ### Electronics & Embedded Systems Engineer 
-**Architecting deterministic, high-reliability embedded ecosystems and avionics-grade hardware.**
+**Architecting deterministic, high-reliability embedded ecosystems and Mission Critical hardware.**
 
 </div>
 
