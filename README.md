@@ -12,7 +12,7 @@ I am an Electronics and Communication Engineering student demonstrating profound
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sshgurkiratsingh) 
 ---
 
-## Core Architecture & Trajectory
+## Core Architecture 
 
 * **Hardware Engineering:** Designing rigorous schematic diagrams and high-reliability PCB layouts for avionics-grade components, meticulously adhering to defense-grade quality and performance standards .
 * **Embedded Systems Architecture:** Spearheading modular, cross-platform microcontroller ecosystems employing bespoke encoding, hardware redundancy, and rigorous handshaking protocols for deterministic operational integrity .
@@ -20,7 +20,7 @@ I am an Electronics and Communication Engineering student demonstrating profound
 
 ---
 
-## Flagship Open-Source Architectures
+## Projects
 
 * **`CCMS_PORTAL` (Modular Centralised Control & Management System):** A modular multi-node hardware ecosystem utilizing RP2040, ATmega8, and ESP32 microcontrollers . Integrates specialized PCBs for MCU cores and telemetry, employing high-noise-immunity differential communication protocols for reliable inter-card data exchange within industrial parameters .
 * **`DigitalLabKit`:** Engineered a comprehensive hardware-software ecosystem for real-time integrated circuit (IC) testing and truth table verification . Integrates a deterministic command encoding scheme to translate high-level test sequences into time-aligned digital vectors .
